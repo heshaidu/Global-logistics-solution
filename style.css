@@ -1,0 +1,133 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar .logo span {
+    color: #ffc107;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links .dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    list-style: none;
+    padding: 0.5rem 0;
+    display: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.dropdown-menu li {
+    padding: 0.5rem 1rem;
+}
+
+.dropdown-menu li a:hover {
+    color: #ffc107;
+}
+
+/* Navbar buttons */
+.nav-buttons button {
+    margin-left: 1rem;
+    padding: 0.5rem 1rem;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.quote-btn {
+    background-color: #ffc107;
+    color: #fff;
+}
+
+.sign-btn {
+    background-color: #333;
+    color: #fff;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 5%;
+    gap: 2rem;
+}
+
+.hero-text h5 {
+    color: #ffc107;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text h1 span {
+    color: #ffc107;
+}
+
+.hero-text p {
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.discover-btn {
+    background-color: #ffc107;
+    color: #fff;
+    padding: 0.7rem 1.5rem;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-image img {
+    width: 600px;
+    max-width: 100%;
+    border-radius: 5px;
+}

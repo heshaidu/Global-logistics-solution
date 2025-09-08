@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TransMax Logistics</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 8%;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .left {
+      flex: 1;
+      position: relative;
+    }
+
+    .left img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 6px;
+      display: block;
+    }
+
+    .clients-box {
+      position: absolute;
+      bottom: -20px;
+      left: 20px;
+      background: #ff6d3b;
+      color: #fff;
+      padding: 18px 30px;
+      border-radius: 4px;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .clients-box span {
+      font-size: 14px;
+      display: block;
+      font-weight: normal;
+    }
+
+    .right {
+      flex: 1;
+    }
+
+    .right h2 {
+      font-size: 34px;
+      margin-bottom: 20px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .right h2 span {
+      color: #ff6d3b;
+    }
+
+    .right p {
+      margin-bottom: 18px;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #fff;
+      border: 2px solid #222;
+      padding: 12px 22px;
+      text-decoration: none;
+      color: #222;
+      font-weight: bold;
+      border-radius: 4px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #222;
+      color: #fff;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .left img {
+        margin: 0 auto;
+      }
+      .clients-box {
+        position: static;
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="container">
+    <!-- Left side -->
+    <div class="left">
+      <img src="https://i.ibb.co/QYhSP6H/logistics.jpg" alt="Worker with clipboard">
+      <div class="clients-box">
+        15,350+ 
+        <span>Clients Worldwide</span>
+      </div>
+    </div>
+
+    <!-- Right side -->
+    <div class="right">
+      <h2>TransMax Logistics <br> Around <span>the World</span></h2>
+      <p>Transmax is the world’s driving worldwide coordinations </br>supplier — we uphold industry and exchange the worldwide </br>trade of merchandise through land transport.</p>
+      <p>Our worth added administrations guarantee the progression of </br>products proceeds consistently and supply chains stay lean and </br>streamlined for progress.</p>
+      <a href="#" class="btn">MORE ABOUT US</a>
+    </div>
+  </section>
+
+</body>
+</html>
